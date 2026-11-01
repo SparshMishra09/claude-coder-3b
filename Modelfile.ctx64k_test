@@ -1,0 +1,2 @@
+﻿FROM hisparshmishra1/claude-coder-3b:latest
+PARAMETER num_ctx 65536

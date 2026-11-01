@@ -1,0 +1,28 @@
+# Model weights & binary artifacts (exceed GitHub file limits)
+*.gguf
+*.bin
+*.pt
+*.safetensors
+serving/*.gguf
+serving/v5/
+serving/v6/
+kaggle_logs/
+
+# Datasets (generated programmatically by train.py)
+dataset/
+*.jsonl
+
+# Logs & temp files
+*.log
+*.tmp
+scratch/
+__pycache__/
+*.pyc
+
+# Environment & local credentials
+.env
+venv/
+env/
+.DS_Store
+Thumbs.db
+graphify-out/
